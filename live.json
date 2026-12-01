@@ -1,0 +1,12 @@
+{
+  "sites": [],
+  "lives": [
+    {
+      "name": "itv直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u",
+      "playerType": 1,
+      "epg": "https://epg.pw/xmltv/epg_CN.xml"
+    }
+  ]
+}
